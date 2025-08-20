@@ -1,0 +1,85 @@
+body,
+html {
+  height: 100%;
+}
+
+.hero {
+  height: 50%;
+  background-color: rgb(6, 6, 99);
+}
+
+.hero-text {
+  text-align: center;
+  color: white;
+  padding-top: 50px;
+}
+
+.card-container {
+  display: flex;
+}
+
+.card {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  background-color: whitesmoke;
+}
+.card-header {
+  display: flex;
+  justify-items: left;
+  background-color: navy;
+  color: white;
+  font-size: 24px;
+  padding: 16px;
+  width: auto;
+  height: auto;
+}
+
+.card-header small {
+  font-size: 12px;
+}
+
+.card-content {
+  display: flex;
+  justify-content: center;
+}
+.card-content sup {
+  font-size: 24px;
+}
+
+.card-content1 {
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.card-content2 {
+  display: grid;
+  justify-items: left;
+}
+
+.card-content3 button {
+  background-color: dodgerblue;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+}
+
+.faq-container {
+  display: grid;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.faq-container h1 {
+  text-align: center;
+}
+
+.faq-content {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  justify-content: space-evenly;
+  padding: 40px;
+  gap: 40px;
+  text-justify: auto;
+}
